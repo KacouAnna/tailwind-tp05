@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tp-05</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header>
+        <nav class="flex flex-col sm:flex-row items-center justify-between gap-3 p-3 sm:p-4 bg-amber-800">
+            <div>
+                <img src="medias/logo.png" alt="logo" class="h-16 w-16 sm:h-20 sm:w-20">
+            </div>
+            <div>
+                <ul class="flex flex-wrap justify-center items-center gap-3 sm:gap-4">
+                    <li><a href="#" class="text-black font-bold hover:text-orange-200">Accueil</a></li>
+                    <li><a href="#" class="text-black font-bold hover:text-orange-200">Présentation</a></li>
+                    <li><a href="#" class="text-black font-bold hover:text-orange-200">Support</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="flex flex-col md:flex-row min-h-screen">
+        <aside class="w-full md:w-64 md:shrink-0 bg-amber-950 text-white p-4 md:p-5">
+            <div class="text-orange-100 flex flex-col gap-3">
+                <p><a href="#Tolkien">Le Hobbit de J. R. R. TOLKIEN</a></p>
+
+                <p><a href="#Prince">Le Petit Prince de Antoine de St Exupéry</a></p>
+
+                <p><a href="#Narnia">Le Monde de Narnia de C. S. LEWIS</a></p>
+            </div>
+        </aside>
+        <main class="flex-1 min-w-0 bg-gray-100 p-3 sm:p-5">
+            <section class="flex flex-col gap-5 sm:gap-8">
+                <div class="relative p-1 sm:p-4">
+                    <div class="flex flex-col sm:flex-row items-stretch gap-4">
+                        <div class="w-full sm:w-1/3 shrink-0">
+                            <img src="medias/hobbit.png" alt="Le Hobbit" class="w-full h-64 sm:h-80 md:h-96 object-contain">
+                        </div>
+                        <div class="relative flex-1 min-w-0 border border-white rounded-xl shadow-md p-4">
+                            <div class="absolute top-2 right-2 bg-amber-700 text-white text-xs sm:text-sm px-3 py-1 rounded-md">
+                                Nouveau
+                            </div>
+                            <h2 class="text-xl font-bold mb-4 pr-20" id="Tolkien">
+                                Le Hobbit de J. R. R. TOLKIEN
+                            </h2>
+                            <p>
+                                Bilbo Sacquet est un Hobbit paisible qui mène une vie tranquille dans son confortable trou de Hobbit, à l'abri des dangers et des aventures. Il aime manger, se reposer et profiter de son quotidien, sans jamais chercher à découvrir le monde extérieur. Pourtant, sa vie va prendre un tournant inattendu lorsqu'il reçoit la visite de Gandalf, un mystérieux magicien, accompagné de treize nains dirigés par Thorin Écu-de-Chêne.
+                                Ces derniers souhaitent entreprendre un long voyage vers la Montagne Solitaire, autrefois royaume prospère des Nains, afin de récupérer leur trésor ancestral. Celui-ci a été volé par Smaug, un terrible dragon qui s'est installé dans la montagne et garde jalousement les richesses. Gandalf estime que Bilbo pourrait être utile à cette expédition et le pousse à rejoindre le groupe en tant que cambrioleur, malgré son manque total d'expérience...
+                           </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative p-1 sm:p-4">
+                    <div class="flex flex-col sm:flex-row items-stretch gap-4">
+                        <div class="w-full sm:w-1/3 shrink-0">
+                            <img src="medias/prince.png" alt="Le Hobbit" class="w-full h-64 sm:h-80 md:h-96 object-contain">
+                        </div>
+                        <div class="relative flex-1 min-w-0 border border-white rounded-xl shadow-md p-4">
+                            <div class="absolute top-2 right-2 bg-amber-700 text-white text-xs sm:text-sm px-3 py-1 rounded-md">
+                                Nouveau
+                            </div>
+                            <h2 class="text-xl font-bold mb-4 pr-20"id="Prince">
+                                Le Petit Prince de Antoine de St Exupéry
+                            </h2>
+                            <p>
+                                Un aviateur raconte comment, à la suite d'une panne de moteur, il se retrouve seul au milieu du désert du Sahara. Alors qu'il tente de réparer son avion, il fait une rencontre totalement inattendue : un petit garçon aux cheveux blonds qui lui demande de lui dessiner un mouton. Intrigué par cet étrange enfant, l'aviateur découvre peu à peu son histoire et comprend qu'il vient d'une toute petite planète appelée l'astéroïde B 612.
+                                Sur cette planète, le Petit Prince vivait seul, prenant soin de ses trois volcans et arrachant régulièrement les pousses de baobabs avant qu'elles ne deviennent trop grandes et ne détruisent son petit monde. I                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative p-1 sm:p-4">
+                    <div class="flex flex-col sm:flex-row items-stretch gap-4">
+                        <div class="w-full sm:w-1/3 shrink-0">
+                            <img src="medias/narnia.png" alt="Le Hobbit" class="w-full h-64 sm:h-80 md:h-96 object-contain">
+                        </div>
+                        <div class="relative flex-1 min-w-0 border border-white rounded-xl shadow-md p-4">
+                            <div class="absolute top-2 right-2 bg-amber-700 text-white text-xs sm:text-sm px-3 py-1 rounded-md">
+                                Nouveau
+                            </div>
+                            <h2 class="text-xl font-bold mb-4 pr-20" id="Narnia">
+                                Le Monde de Narnia de C. S. LEWIS
+                            </h2>
+                            <p>
+                                Le Monde de Narnia est une série de sept romans qui raconte les aventures extraordinaires de plusieurs enfants transportés dans un univers magique appelé Narnia. Ce monde merveilleux est peuplé d'animaux qui parlent, de créatures mythologiques, de rois, de reines et de puissants êtres magiques. Mais derrière ses paysages féeriques se cachent aussi de grandes batailles, des trahisons, des épreuves et des choix difficiles.
+                                L'histoire commence avec quatre enfants, Peter, Susan, Edmund et Lucy Pevensie, qui sont envoyés vivre dans une grande maison à la campagne pendant la Seconde Guerre mondiale.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
